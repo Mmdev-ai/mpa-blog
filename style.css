@@ -1,0 +1,126 @@
+/*Nav Bar*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    background-color: rgb(250, 206, 206);
+}
+
+nav {
+    background-color: rgb(255, 229, 204);
+    padding: 10px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgb(181, 131, 141);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: white;
+    border: 2px solid rgb(36, 97, 113);
+    padding: 5px;
+    object-fit: contain;
+}   
+
+.logo-text {
+    font-size: 28px;
+    color: rgb(14, 7, 11);
+    font-weight: 600;
+    font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.left h4 {
+    color: rgb(14, 7, 1);
+    font-size: 18px;
+    font-family: 'Georgia', 'Times New Roman', serif;
+}
+
+.left button {
+    padding: 10px 20px;
+    border: 1px;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    font-family: 'Georgia', 'Times New Roman', serif;
+    
+}
+
+.Rent {
+    background-color: rgb(91, 91, 202);
+}
+
+.Subscribe {
+    background-color: rgb(117, 57, 200);
+}
+
+.Login {
+    background-color: rgb(100, 127, 215);
+}
+
+/* Hero Section*/
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+  }
+  
+  .hero h1 {
+    font-size: 42px;
+    font-weight: 900;
+    margin-bottom: 15px;
+  }
+  .hero h1 span {
+    color: rgb(33, 68, 121);
+  }
+  
+  .hero p {
+    font-size: 13px;
+    color: rgb(110, 11, 62);
+    max-width: 600px;
+    margin: 10px auto 20px;
+  }
+  
+  .hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    
+  }
+  .blue {
+    background-color: blue;
+    padding: 10px 20px;
+    border: 1px;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+  }
+.red {
+    background-color: red;
+    padding: 10px 20px;
+    border: 1px;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}  
